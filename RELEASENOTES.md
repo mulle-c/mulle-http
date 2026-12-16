@@ -1,6 +1,9 @@
 ### 0.1.15
 
 
+
+
+
 * Skip dependency resolution when `LINK_PHASE` is off, avoiding `"MULLE__FOO__LIBRARY` was not found" configure failures during parallel multi-phase crafts
 * Clear `LIBRARY_COMPILE_TARGET` and `LIBRARY_LINK_TARGET` for header-only (INTERFACE) libraries, so callers can detect them and skip target personalization that would otherwise fail
 
